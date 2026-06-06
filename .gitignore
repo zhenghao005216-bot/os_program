@@ -1,0 +1,8 @@
+build/
+*.o
+*.exe
+.vscode/
+*.zip
+*.docx
+*.pdf
+学号_姓名_OS实验报告/
